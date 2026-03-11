@@ -15,15 +15,15 @@ namespace InterfaceExercise
             Truck objTruck = new Truck() { Year = 2017, Make = "Chevrolet", Model = "Silverado", NoOfWheels = 8, BedLength = 2500, TowingCapacity = 13300, CompanyName = "Truck Holding Company", YearEstablished = 1996 };
             SUV objSUV = new SUV() { Year = 2018, Make = "Honda", Model = "CR-V", NoOfWheels = 6, HasThirdRowSeating = true, SeatingConfiguration = "2-3-3", CompanyName = "SUV Holding Company", YearEstablished = 1997 };
 
-            // Because all the three classes 'Car', 'Truck' and 'SUV' are implemenenting both the interfaces 'IVehicle' and 'ICompany',
-            // all the members from both the interfaces are available to their classes' constructors, and in the 'DisplayDetails' function's
-            // parameter of type 'IVehicle' (or even if its 'ICompany'), all the objects can be passed with all of their values.
+            // Because all the three classes 'Car', 'Truck' and 'SUV' are implemenenting the interface 'IVehicle' which is extended by 'ICompany',
+            // all the members from both the interfaces are available to their classes' constructors, and in all classes, the 'DisplayDetails' function's parameter of type 'IVehicle' (or even 'ICompany'), 
+            // all the objects can be passed with all of their values.
             objCar.DisplayDetails(objCar);
             objTruck.DisplayDetails(objTruck);
             objSUV.DisplayDetails(objSUV);
 
-            //In order to also interpolate values from ICompany, research how to extend interfaces. - NOT REQUIRED HERE AS ALL THE MEMBERS OF IMPLIMENTING CLASSS ARE AVAILABLE.
-            // PLEASE CHECK THE 'Research' Branch for "Extended Interface".
+            //In order to also interpolate values from ICompany, research how to extend interfaces. - COMPLETED
+            // With the extended interfaces, the etending interface duplication, in their deriving classes, does not require duplication of the extending interface members.
             
         }
     }

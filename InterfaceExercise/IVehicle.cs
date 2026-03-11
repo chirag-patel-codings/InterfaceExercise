@@ -4,7 +4,8 @@ using System.Diagnostics.Contracts;
 namespace InterfaceExercise;
 
 // Create 2 Interfaces called IVehicle & ICompany
-public interface IVehicle
+// Extending 'IVehicle' interface with 'ICompany'
+public interface IVehicle : ICompany
 {
     
     // Create 4 members that Car, Truck, & SUV all have in common.

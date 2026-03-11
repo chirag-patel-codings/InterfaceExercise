@@ -5,7 +5,7 @@ namespace InterfaceExercise;
 
 // Create 3 classes called Car , Truck , & SUV
 // Set each class to inherit from both IVehicle and ICompany and implement their members.
-public class SUV : IVehicle, ICompany
+public class SUV : IVehicle
 {
 
     // ICompany interface members
