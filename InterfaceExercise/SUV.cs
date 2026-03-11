@@ -4,7 +4,7 @@ using System.Security.Cryptography.X509Certificates;
 namespace InterfaceExercise;
 
 // Create 3 classes called Car , Truck , & SUV
-// Set each class to inherit from both IVehicle and ICompany and implement their members.
+// Set each class to inherit from both IVehicle and ICompany and implement their members. - NOT REQUIRED as 'IVehicle' is extended by 'ICompany'
 public class SUV : IVehicle
 {
 
