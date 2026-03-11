@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Diagnostics.Contracts;
+using System.Xml.Schema;
 
 namespace InterfaceExercise;
 
@@ -15,7 +16,23 @@ public interface IVehicle : ICompany
     public int NoOfWheels { get; set; }
 
     // Option for displaying values: 
-    // Create a stubbed out method called DisplayDetails in your IVehicle interface.
-    public void DisplayDetails(IVehicle insObject); // 'IVehicle' would allow any/every implementing class.
-
+    // Create a stubbed out method called DisplayDetails in your IVehicle interface. - Implemented as Default Interface Method. -- WORKING CORRECTLY
+    // 
+    /// <summary>
+    /// Display all the properties of all the objects that implements the 'IVehicle' interface
+    /// This is the Default Method Creation in Interface, which is not recommended practise but done for learning.
+    /// </summary>
+    /// <param name="insObject">'IVehicle' would allow any/every implementing class.</param>
+    public void DisplayDetails(IVehicle insObject) 
+    {
+        
+        // Accessing the object details through System.Type class and System.Reflection.PropertyInfo[] array
+        var vehicleProperties = insObject.GetType().GetProperties();
+        foreach(var vehicleProperty in vehicleProperties)
+        {
+            Console.WriteLine($"{vehicleProperty.Name}: {vehicleProperty.GetValue(insObject)}");
+        }
+        Console.WriteLine("-------------------------------------");
+    }
+    
 }

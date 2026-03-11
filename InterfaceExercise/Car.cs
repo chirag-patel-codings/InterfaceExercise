@@ -21,6 +21,7 @@ public class Car: IVehicle
     public bool IsConvertible { get; set; } = true;
     public double TrunkCapacity { get; set; }     // Cubic foot
 
+    /*
     // Implement the stubbed out method in the derived classes.
     public void DisplayDetails(IVehicle insObject)
     {
@@ -33,4 +34,5 @@ public class Car: IVehicle
         }
         Console.WriteLine("-------------------------------------");
     }
+    */
 }

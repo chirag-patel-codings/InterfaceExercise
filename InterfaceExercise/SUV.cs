@@ -22,6 +22,7 @@ public class SUV : IVehicle
     public bool HasThirdRowSeating { get; set; }
     public string SeatingConfiguration { get; set; }        // "2-2-3" or "2-3-3"
 
+/*
     // Implement the stubbed out method in the derived classes.
     public void DisplayDetails(IVehicle insObject)
     {
@@ -34,5 +35,6 @@ public class SUV : IVehicle
         }
         Console.WriteLine("-------------------------------------");
     }
+*/
 
 }

@@ -21,6 +21,7 @@ public class Truck : IVehicle
     public int TowingCapacity { get; set; }     // Lbs
     public double BedLength { get; set; }       // Inches
 
+    /*
     // Implement the stubbed out method in the derived classes.
     public void DisplayDetails(IVehicle insObject)
     {
@@ -34,6 +35,6 @@ public class Truck : IVehicle
         Console.WriteLine("-------------------------------------");
 
     }
-
+    */
     
 }
