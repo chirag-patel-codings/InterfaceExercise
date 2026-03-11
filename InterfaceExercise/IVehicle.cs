@@ -15,6 +15,6 @@ public interface IVehicle
 
     // Option for displaying values: 
     // Create a stubbed out method called DisplayDetails in your IVehicle interface.
-    public void DisplayDetails(IVehicle insObject); // 'IVehicle' would allow any/every implementing class.
+    public void DisplayDetails(IVehicle insObject); // 'IVehicle' (or 'ICompany') would allow any/every implementing class.
 
 }
