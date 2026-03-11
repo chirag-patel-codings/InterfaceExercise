@@ -8,41 +8,22 @@ namespace InterfaceExercise
         {
             //TODO Be sure to follow BEST PRACTICES when creating classes and interfaces
 
-            //Create 2 Interfaces called IVehicle & ICompany
-
-            //Create 3 classes called Car , Truck , & SUV
-
-            //In your IVehicle:
-            
-                /* Create 4 members that Car, Truck, & SUV all have in common.
-                 * Example: public int NumberOfWheels { get; set; }
-                 */
-            
-
-            //In ICompany: 
-            
-                /* Create 2 members that are specific to each every company
-                 * regardless of vehicle type.
-                 * Example: public string Logo { get; set; }
-                 */
-
-            //In each of your Car, Truck, and SUV classes
-
-                /* Create 2 members that are specific to each class
-                 * Example for Car: public bool HasTrunk { get; set; }
-                 * Example for SUV: public int NumberOfSeats { get; set; }
-                 *
-                 * Then, Set each class to inherit from both IVehicle and ICompany and implement their members.
-                 */
-
             //Now, create objects of your 3 classes and give their members values.
             //Creatively display and organize their values
             
-            //Option for displaying values: 
-            //Create a stubbed out method called DisplayDetails in your IVehicle interface.
-            //Implement the stubbed out method in the derived classes.
-            //In the scope of them method, use string interpolation to display property values.
-            //In order to also interpolate values from ICompany, research how to extend interfaces.
+            Car objCar = new Car() { Year = 2016, Make = "Toyota", Model = "Corolla", NoOfWheels = 4, IsConvertible = false, TrunkCapacity = 25.3, CompanyName = "Car Holding Company", YearEstablished = 1995 };
+            Truck objTruck = new Truck() { Year = 2017, Make = "Chevrolet", Model = "Silverado", NoOfWheels = 8, BedLength = 2500, TowingCapacity = 13300, CompanyName = "Truck Holding Company", YearEstablished = 1996 };
+            SUV objSUV = new SUV() { Year = 2018, Make = "Honda", Model = "CR-V", NoOfWheels = 6, HasThirdRowSeating = true, SeatingConfiguration = "2-3-3", CompanyName = "SUV Holding Company", YearEstablished = 1997 };
+
+            // Because all the three classes 'Car', 'Truck' and 'SUV' are implemenenting both the interfaces 'IVehicle' and 'ICompany',
+            // all the members from both the interfaces are available to their classes' constructors, and in the 'DisplayDetails' function's
+            // parameter of type 'IVehicle' (or even if its 'ICompany'), all the objects can be passed with all of their values.
+            objCar.DisplayDetails(objCar);
+            objTruck.DisplayDetails(objTruck);
+            objSUV.DisplayDetails(objSUV);
+
+            //In order to also interpolate values from ICompany, research how to extend interfaces. - NOT REQUIRED HERE AS ALL THE MEMBERS OF IMPLIMENTING CLASSS ARE AVAILABLE.
+            // PLEASE CHECK THE 'Research' Branch for "Extended Interface".
             
         }
     }
